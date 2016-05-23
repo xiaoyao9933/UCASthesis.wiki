@@ -1,6 +1,6 @@
 1. 找不到 zhnumber.sty?
 
-    利用 MikTex 或者 TexLive 的包管理机制，可以安装该宏包。 值得一提的是，使用MikTex 的 TexWorks编译， 将自动解决所需的依赖包。
+    利用 MikTex 或者 TexLive 的包管理机制，可以安装该宏包。 值得一提的是，使用MikTex 的 TexWorks编译， 将自动解决所需的依赖包。 不过请注意的是，由于 CTEX 包过于老旧，目前的模板版本不支持 CTEX，请使用 MikTex和 TexLive 原始发行版解决这些问题。
 
 2. Windows 下如何编译？
 
