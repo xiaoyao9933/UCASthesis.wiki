@@ -4,7 +4,8 @@
 
 2. Windows 下如何编译？
 
-    简单的来讲，使用各大工具的xelatex 或者pdflatex编译方式都可以解决，我建议使用 xelatex，多编译两次就可以解决引用和参考文献问题。
+    例如，利用MikTex 自带的TexWorks应用里的XeLaTex + MakeIndex + BibTex的编译方式编译main.tex主文件。MikTeX 可以同时自动解决宏包依赖问题。
+
 3. 如何修改源代码？
 
    理论上你应该修改 dtx 文件，然后重新编译模板生成 cls 和 cfg 文件。但鉴于很多人改模板只是私用，所以你直接该 cls 或者 cfg 文件也可以。
