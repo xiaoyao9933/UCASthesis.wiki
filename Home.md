@@ -1,14 +1,14 @@
 ## 找不到 zhnumber.sty?
 
-    利用 MikTex 或者 TexLive 的包管理机制，可以安装该宏包。 值得一提的是，使用MikTex 的 TexWorks编译， 将自动解决所需的依赖包。 不过请注意的是，由于 CTEX 包过于老旧，目前的模板版本不支持 CTEX，请使用 MikTex和 TexLive 原始发行版解决这些问题。
+利用 MikTex 或者 TexLive 的包管理机制，可以安装该宏包。 值得一提的是，使用MikTex 的 TexWorks编译， 将自动解决所需的依赖包。 不过请注意的是，由于 CTEX 包过于老旧，目前的模板版本不支持 CTEX，请使用 MikTex和 TexLive 原始发行版解决这些问题。
 
 ## Windows 下如何编译？
 
-    例如，利用MikTex 自带的TexWorks应用里的XeLaTex + MakeIndex + BibTex的编译方式编译main.tex主文件。MikTeX 可以同时自动解决宏包依赖问题。
+例如，利用MikTex 自带的TexWorks应用里的XeLaTex + MakeIndex + BibTex的编译方式编译main.tex主文件。MikTeX 可以同时自动解决宏包依赖问题。
 
 ## 如何修改源代码？
 
-   理论上你应该修改 dtx 文件，然后重新编译模板生成 cls 和 cfg 文件。但鉴于很多人改模板只是私用，所以你直接该 cls 或者 cfg 文件也可以。
+理论上你应该修改 dtx 文件，然后重新编译模板生成 cls 和 cfg 文件。但鉴于很多人改模板只是私用，所以你直接该 cls 或者 cfg 文件也可以。
    
 ## 中文字体如何配置？
 理论上来讲，写我们所的学位论文只能用微软的宋体，仿宋，黑体等字体，用mac或linux下的其他字体进行替换是不行的，所以你需要通过以下方法安装微软的版权字体。
@@ -33,7 +33,7 @@
 
 3. 手工将您main.tex中产生的改动，复制到新模板的main.tex中，比如include语句。
 
-d. 测试是否能够编译。
+4. 测试是否能够编译。
 
 ## **国科大新版标准注意事项**：
 
