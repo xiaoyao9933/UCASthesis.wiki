@@ -46,3 +46,33 @@
 请参照 https://github.com/hushidong/biblatex-gb7714-2015
 
 另外值得提醒的是，有的时候你写的bib文件或者google上下载下来的模式不一定规范，建议你看下biber的log，里面会有很多有用的建议和警告信息。
+
+## 错误信息处理集锦
+
+1. 字符集错误信息
+
+       Package biblatex Info: Trying to load bibliography style 'gb7714-2015'...
+       Package biblatex Info: ... file 'gb7714-2015.bbx' found.
+       (./gb7714-2015.bbx
+       ! Package inputenc Error: Unicode char ﻿ (U+FEFF)
+       (inputenc) not set up for use with LaTeX.
+
+这是因为调用了pdflatex编译或者latexmk的编译方式选择错误。由于本模板已经彻底放弃pdflatex的支持了，所以使用pdflatex会出现错误信息。在有的IDE编辑中，比如TexMaker写死了latexmk的命令为pdflatex方式，请修改编译命令为xelatex，比如在TexMaker中，latexmk被强行配置为
+
+       "latexmk" -e "$pdflatex=q/pdflatex -synctex=1 -interaction=nonstopmode/" -pdf %.tex
+
+实际上这样写死的做法忽视了我们在.latexmkrc里配置的xelatex信息，需要修改为：
+
+       "latexmk" -e "$pdflatex=q/xelatex -synctex=1 -interaction=nonstopmode/" -pdf %.tex
+
+或者
+
+       "latexmk" -pdf %.tex
+       
+
+
+       Package biblatex Info: Trying to load bibliography style 'gb7714-2015'...
+       Package biblatex Info: ... file 'gb7714-2015.bbx' found.
+       (./gb7714-2015.bbx
+       ! Package inputenc Error: Unicode char ﻿ (U+FEFF)
+       (inputenc) not set up for use with LaTeX.
