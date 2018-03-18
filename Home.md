@@ -69,10 +69,3 @@
 
        "latexmk" -pdf %.tex
        
-
-
-       Package biblatex Info: Trying to load bibliography style 'gb7714-2015'...
-       Package biblatex Info: ... file 'gb7714-2015.bbx' found.
-       (./gb7714-2015.bbx
-       ! Package inputenc Error: Unicode char ﻿ (U+FEFF)
-       (inputenc) not set up for use with LaTeX.
