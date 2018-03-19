@@ -39,13 +39,15 @@
 
 1. 新版文献编译使用biber而不是bibtex进行编译了，所以main.tex里面修改了定义和输出参考文献的几条语句。
 
-2. 如果您使用编辑器IDE环境如TexWorks，Texstudio，Winedt等，请务必将编译方式设置为latexmk方式， 如果没有则设置为xelatex + biber方式。如果以上两种方式都没有，则设置为xelatex + biblatex, 然后在IDE preference里面将 biblatex命令替换为biber。
+2. 如果您使用编辑器IDE环境如TexWorks，Texstudio，Winedt等，请务必将编译方式设置为latexmk方式， 如果没有则设置为xelatex + biber方式。如果以上两种方式都没有，则设置为xelatex + biblatex, 然后在IDE preference里面将 biblatex命令替换为biber。一般各种编辑器都有自定义typedef命令的方式，自己定义一个latexmk不难的。
 
 3. 默认参考文献引用格式为顺序数字制，这是国科大撰写指导规定里允许的，当然也比较简单。如果您一定要使用作者年份制，请按照main.tex里的注释部分进行修改，但是我不推荐这种，虽然大体上差不多了，但仍有些细节和国科大的要求不太一样，而我不会改那个参考文献模板。
 
 请参照 https://github.com/hushidong/biblatex-gb7714-2015
 
 另外值得提醒的是，有的时候你写的bib文件或者google上下载下来的模式不一定规范，建议你看下biber的log，里面会有很多有用的建议和警告信息。
+
+4. 已知不足之处：附录的页眉标题和目录里面分别只显示“附录”和“附 录”我暂时搞不定，有机会再弄吧；行间距和页边距的问题啊，我也是很痛苦的啊，差不多就可以了吧，跟word稍微有点不一样，如果你不较真看不出来，就先这样吧，实在是没时间弄了。
 
 ## 错误信息处理集锦
 
