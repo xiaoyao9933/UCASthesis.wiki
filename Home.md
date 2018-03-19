@@ -31,7 +31,7 @@
 
 2. 将你已有的论文路径里的data和figures目录覆盖替换到新目录下同样位置，**除了figures/ucaslogo.eps和figures/ucaslogo.pdf文件不替换，如果新版模板改动了国科大的logo**
 
-3. 手工将您main.tex中产生的改动，复制到新模板的main.tex中，比如include语句。
+3. 手工将您main.tex中产生的改动，复制到新模板的main.tex中，比如include语句。**在mini fix时，我不会动这个main.tex文件的，所以一般时候该步骤不用执行。**
 
 4. 测试是否能够编译。
 
