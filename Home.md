@@ -4,7 +4,7 @@
 
 ## Windows 下如何编译？
 
-例如，利用MikTex 自带的TexWorks应用里的XeLaTex + MakeIndex + BibTex的编译方式编译main.tex主文件。MikTeX 可以同时自动解决宏包依赖问题。
+例如，利用MikTex 自带的TexWorks应用里的XeLaTex + Biber的编译方式编译main.tex主文件。MikTeX 可以同时自动解决宏包依赖问题。
 
 ## 如何修改源代码？
 
@@ -39,7 +39,7 @@
 
 1. 新版文献编译使用biber而不是bibtex进行编译了，所以main.tex里面修改了定义和输出参考文献的几条语句。
 
-2. 如果您使用编辑器IDE环境如TexWorks，Texstudio，Winedt等，请务必将编译方式设置为latexmk方式， 如果没有则设置为xelatex + biber方式。如果以上两种方式都没有，则设置为xelatex + biblatex, 然后在IDE preference里面将 biblatex命令替换为biber。一般各种编辑器都有自定义typedef命令的方式，自己定义一个latexmk不难的。
+2. 如果您使用编辑器IDE环境如TexWorks，Texstudio，Winedt等，请务必将编译方式设置为latexmk方式， 如果没有则设置为xelatex + biber方式。如果以上两种方式都没有，则设置为xelatex + biblatex, 然后在IDE preference里面将 biblatex命令替换为biber。一般各种编辑器都有自定义typedef命令的方式，自己定义一个latexmk不难的。 Texstudio自带latexmk工作的不错。
 
 3. 默认参考文献引用格式为顺序数字制，这是国科大撰写指导规定里允许的，当然也比较简单。如果您一定要使用作者年份制，请按照main.tex里的注释部分进行修改，但是我不推荐这种，虽然大体上差不多了，但仍有些细节和国科大的要求不太一样，而我不会改那个参考文献模板。
 
@@ -70,4 +70,8 @@
 或者
 
        "latexmk" -pdf %.tex
+
+2. Package biblatex Error: Option 'date=year' invalid. ...gle{iftlfive}{\switchversion{3.0}{opt}}{}
+
+这个是因为你的biblatex包的版本太老旧了，gst 7714-2015参考文献模板要求最低的版本是3.0，所以你需要通过texlive或者miktex的包管理更新一下这个包。
        
