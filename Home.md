@@ -74,4 +74,22 @@
 2. Package biblatex Error: Option 'date=year' invalid. ...gle{iftlfive}{\switchversion{3.0}{opt}}{}
 
 这个是因为你的biblatex包的版本太老旧了，gst 7714-2015参考文献模板要求最低的版本是3.0，所以你需要通过texlive或者miktex的包管理更新一下这个包。
+
+3. 参考文献输出中，总是出现“未知出版商”什么的，很烦人，怎么办？
+
+在参考文献格式原作者的使用指南中已经提示，
+
+https://github.com/hushidong/biblatex-gb7714-2015
+
+即在main.tex中，\usepackage{biblatex}中增加一个gbpub=false的选项，可关闭这个显示。
+
+4. 参考文献期刊的最后多了重复的作者怎么办？
+
+更新一下代码里最新的gb7714-2015.bbx文件吧。
+
+
+
+
+
+
        
