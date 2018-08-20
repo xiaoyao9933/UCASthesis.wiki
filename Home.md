@@ -2,6 +2,8 @@
 
 利用 MikTex 或者 TexLive 的包管理机制，可以安装该宏包。 值得一提的是，使用MikTex 的 TexWorks编译， 将自动解决所需的依赖包。 不过请注意的是，由于 CTEX 包过于老旧，目前的模板版本不支持 CTEX，请使用 MikTex和 TexLive 原始发行版解决这些问题。
 
+如果使用 `TexLive` 和 `TexMaker`，请注意不要同时安装 `CTEX` 环境，否则仍然会出现此问题。
+
 ## Windows 下如何编译？
 
 例如，利用MikTex 自带的TexWorks应用里的XeLaTex + Biber的编译方式编译main.tex主文件。MikTeX 可以同时自动解决宏包依赖问题。
